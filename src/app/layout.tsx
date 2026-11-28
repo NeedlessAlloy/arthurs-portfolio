@@ -25,7 +25,7 @@ export const viewport: Viewport = {
 	maximumScale: 5,
 };
 
-const BASE_URL = "https://needless2say.github.io/arthurs-portfolio";
+const BASE_URL = "https://needlessalloy.github.io/arthurs-portfolio";
 
 /*
   metadataBase is the ORIGIN only, deliberately. Next prepends the configured
@@ -34,7 +34,7 @@ const BASE_URL = "https://needless2say.github.io/arthurs-portfolio";
   404s and leaves every share card blank. Absolute URLs below pass through
   untouched, so canonicals are unaffected.
 */
-const ORIGIN = "https://needless2say.github.io";
+const ORIGIN = "https://needlessalloy.github.io";
 
 
 export const metadata: Metadata = {
@@ -198,7 +198,7 @@ export default function RootLayout({
 								// profiles that already rank for the name.
 								sameAs: [
 									"https://www.linkedin.com/in/arthur-krieger-3b986220a/",
-									"https://github.com/Needless2Say",
+									"https://github.com/NeedlessAlloy",
 								],
 								knowsAbout: [
 									"Software Engineering", "Data Engineering", "Platform Engineering",

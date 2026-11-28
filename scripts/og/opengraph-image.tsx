@@ -111,7 +111,7 @@ export default function OpengraphImage() {
 						color: "#64748b",
 					}}
 				>
-					needless2say.github.io/arthurs-portfolio
+					needlessalloy.github.io/arthurs-portfolio
 				</div>
 			</div>
 		),

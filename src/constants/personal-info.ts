@@ -8,7 +8,7 @@ export const PERSONAL_INFO = {
 	resumePdf: "/arthurs-portfolio/Arthur_Krieger_Resume.pdf",
 	links: {
 		linkedin: "https://www.linkedin.com/in/arthur-krieger-3b986220a/",
-		github: "https://github.com/Needless2Say",
+		github: "https://github.com/NeedlessAlloy",
 		instagram: "https://www.instagram.com/needless2say_dbfan/",
 		kriegerdataforge: "https://kriegerdataforge.com",
 	},

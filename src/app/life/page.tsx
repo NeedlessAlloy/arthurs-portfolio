@@ -11,11 +11,11 @@ import { PERSONAL_INFO } from "@/constants/personal-info";
 export const metadata: Metadata = {
 	title: "Life",
 	description: "Arthur Krieger outside of work. Gaming, training along Lake Michigan, building personal projects, and the music that goes with it.",
-	alternates: { canonical: "https://needless2say.github.io/arthurs-portfolio/life" },
+	alternates: { canonical: "https://needlessalloy.github.io/arthurs-portfolio/life" },
 	openGraph: {
 		title: "Life | Arthur Krieger",
 		description: "Gaming, running half marathons at 4:30 AM, biking the Chicago Lakefront Trail, and fine-tuning ML models for fun.",
-		url: "https://needless2say.github.io/arthurs-portfolio/life",
+		url: "https://needlessalloy.github.io/arthurs-portfolio/life",
 		images: [OG_IMAGE],
 	},
 };

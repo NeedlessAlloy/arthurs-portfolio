@@ -15,12 +15,12 @@ export const metadata: Metadata = {
 	title: "Projects",
 	description:
 		"Projects by Arthur Krieger. Data engineering from his job, plus KriegerDataForge, the smithy behind his apps, with an OAuth 2.0 and OIDC identity provider, shared Python and npm packages, app templates, a storefront, and a nutrition tracker. Built with Next.js, React, TypeScript, FastAPI, Python, PostgreSQL, Snowflake, Terraform, and more.",
-	alternates: { canonical: "https://needless2say.github.io/arthurs-portfolio/projects" },
+	alternates: { canonical: "https://needlessalloy.github.io/arthurs-portfolio/projects" },
 	openGraph: {
 		title: "Projects | Arthur Krieger & KriegerDataForge",
 		description:
 			"Data engineering from work, plus KriegerDataForge, the smithy behind his apps, with its own OIDC identity provider, shared Python and npm packages, app templates, a storefront, and a nutrition tracker.",
-		url: "https://needless2say.github.io/arthurs-portfolio/projects",
+		url: "https://needlessalloy.github.io/arthurs-portfolio/projects",
 		images: [OG_IMAGE],
 	},
 };
