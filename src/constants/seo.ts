@@ -1,4 +1,4 @@
-export const SITE_ORIGIN = "https://needless2say.github.io";
+export const SITE_ORIGIN = "https://needlessalloy.github.io";
 export const SITE_URL = `${SITE_ORIGIN}/arthurs-portfolio`;
 
 /*

@@ -1,7 +1,7 @@
 # Deployment. Release → tag → gated manual deploy
 
 How a change on `main` reaches the live site at
-`https://needless2say.github.io/arthurs-portfolio`.
+`https://needlessalloy.github.io/arthurs-portfolio`.
 
 **The site never auto-deploys.** No push, merge, or release ever publishes to GitHub
 Pages on its own. Deployment is always a human initiated, twice gated action.

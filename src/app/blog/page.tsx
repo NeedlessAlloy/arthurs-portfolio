@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 	title: "Blog",
 	description:
 		"Arthur Krieger's blog, for writing about software engineering, data pipelines, machine learning, and building KriegerDataForge. No posts yet.",
-	alternates: { canonical: "https://needless2say.github.io/arthurs-portfolio/blog" },
+	alternates: { canonical: "https://needlessalloy.github.io/arthurs-portfolio/blog" },
 	/*
 	  While there are no posts this page is empty, and an empty indexed page
 	  drags on the quality signal for the whole site. follow stays true so the
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 		title: "Blog | Arthur Krieger & KriegerDataForge",
 		description:
 			"Writing on software engineering, data, and building KriegerDataForge, by Arthur Krieger. No posts yet.",
-		url: "https://needless2say.github.io/arthurs-portfolio/blog",
+		url: "https://needlessalloy.github.io/arthurs-portfolio/blog",
 		images: [OG_IMAGE],
 	},
 };

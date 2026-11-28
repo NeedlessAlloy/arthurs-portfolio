@@ -66,7 +66,7 @@ so the usual header based protections are partial:
 - **Contact form abuse.** `ContactForm.tsx` has an off screen honeypot
   and a client side send cooldown, but those are best-effort. The authoritative
   controls are EmailJS **dashboard** settings. Set **Allowed Origins** to
-  `https://needless2say.github.io` and enable EmailJS rate limiting (see
+  `https://needlessalloy.github.io` and enable EmailJS rate limiting (see
   `.env.kdf.example`).
 - **Dependencies.** `package.json` pins `postcss` via `overrides` to a
   patched `>=8.5.10` because `next` still bundles the vulnerable `8.4.31`

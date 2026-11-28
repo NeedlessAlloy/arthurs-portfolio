@@ -167,7 +167,7 @@ consequence), so the surface that actually applies here is:
 - **EmailJS public key hygiene.** The `NEXT_PUBLIC_*` values are client exposed identifiers by
   design, but they still live only in `.env.kdf` (local) / repo Actions secrets (CI), never
   hardcoded. The **EmailJS dashboard is authoritative** for abuse controls. Allowed Origins =
-  `https://needless2say.github.io` + dashboard rate limiting.
+  `https://needlessalloy.github.io` + dashboard rate limiting.
 - **Contact form abuse controls.** The `ContactForm.tsx` honeypot + send cooldown are
   best effort client side layers. Keep them, but never mistake them for the authoritative
   dashboard controls above.

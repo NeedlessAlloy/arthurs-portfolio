@@ -10,7 +10,7 @@ export default function robots(): MetadataRoute.Robots {
 				allow: "/",
 			},
 		],
-		sitemap: "https://needless2say.github.io/arthurs-portfolio/sitemap.xml",
-		host: "https://needless2say.github.io/arthurs-portfolio",
+		sitemap: "https://needlessalloy.github.io/arthurs-portfolio/sitemap.xml",
+		host: "https://needlessalloy.github.io/arthurs-portfolio",
 	};
 }

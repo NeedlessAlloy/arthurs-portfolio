@@ -64,8 +64,8 @@ export default function ResumePrint() {
 						{PERSONAL_INFO.email}
 						{" · "}Chicago, IL
 						{" · "}linkedin.com/in/arthur-krieger-3b986220a
-						{" · "}github.com/Needless2Say
-						{" · "}needless2say.github.io/arthurs-portfolio
+						{" · "}github.com/NeedlessAlloy
+						{" · "}needlessalloy.github.io/arthurs-portfolio
 					</p>
 				</header>
 

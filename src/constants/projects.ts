@@ -49,7 +49,7 @@ export const PROJECTS: Project[] = [
 			},
 		],
 		links: {
-			github: "https://github.com/Needless2Say",
+			github: "https://github.com/NeedlessAlloy",
 			site: PERSONAL_INFO.links.kriegerdataforge,
 			youtube: [
 				"https://www.youtube.com/embed/emxHI2ybPJ4?si=MjbDHFItsyvVzN-y",

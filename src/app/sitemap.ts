@@ -3,7 +3,7 @@ import { BLOG_POSTS } from "@/constants/blog";
 
 export const dynamic = "force-static";
 
-const BASE = "https://needless2say.github.io/arthurs-portfolio";
+const BASE = "https://needlessalloy.github.io/arthurs-portfolio";
 
 export default function sitemap(): MetadataRoute.Sitemap {
 	/*

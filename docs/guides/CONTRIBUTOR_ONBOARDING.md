@@ -46,7 +46,7 @@ version bump scripts and containerized dev, respectively.
 ## 2. Clone & install
 
 ```bash
-git clone https://github.com/Needless2Say/arthurs-portfolio.git
+git clone https://github.com/NeedlessAlloy/arthurs-portfolio.git
 cd arthurs-portfolio
 
 make setup          # checks Node, runs npm install
@@ -86,7 +86,7 @@ source (`AGENTS.md` critical rule #7).
 > needs them. If you're not touching the contact form, placeholders are okay locally.
 >
 > The **authoritative** anti-abuse controls for the contact form (Allowed Origins =
-> `https://needless2say.github.io`, plus rate limiting) live in the **EmailJS dashboard**,
+> `https://needlessalloy.github.io`, plus rate limiting) live in the **EmailJS dashboard**,
 > not in code. See the notes in `.env.kdf.example` and the README's Security notes.
 
 ---

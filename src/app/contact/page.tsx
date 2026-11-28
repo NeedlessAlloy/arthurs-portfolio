@@ -11,12 +11,12 @@ export const metadata: Metadata = {
 	title: "Contact",
 	description:
 		"Get in touch with Arthur Krieger, Software/Platform Engineer and KriegerDataForge founder, about software, data, fitness technology, and more.",
-	alternates: { canonical: "https://needless2say.github.io/arthurs-portfolio/contact" },
+	alternates: { canonical: "https://needlessalloy.github.io/arthurs-portfolio/contact" },
 	openGraph: {
 		title: "Contact Arthur Krieger | KriegerDataForge",
 		description:
 			"Reach out to Arthur Krieger, software engineer and KriegerDataForge founder.",
-		url: "https://needless2say.github.io/arthurs-portfolio/contact",
+		url: "https://needlessalloy.github.io/arthurs-portfolio/contact",
 		images: [OG_IMAGE],
 	},
 };
@@ -40,7 +40,7 @@ const contacts = [
 	},
 	{
 		label: "GitHub",
-		value: "Needless2Say",
+		value: "NeedlessAlloy",
 		href: PERSONAL_INFO.links.github,
 		description: "Browse my repositories",
 		borderClass: "hover:border-slate-400/50 hover:shadow-[0_0_24px_rgba(148,163,184,0.1)]",
