@@ -204,7 +204,7 @@ export const PROJECTS: Project[] = [
 			"Found that pipeline failure notifications had been silently missing every data source onboarded after a legacy lookup table went stale, so teams might not know their data was broken. Rebuilt the notification queries and checked that the fix added the missing sources without dropping any",
 			"Rewrote 33 queries and 6 dependent views to cover every data domain on the platform, and built three reusable query templates, so onboarding a new domain means filling in a template instead of days of development",
 			"Roughly halved execution time on the busiest queries, cut data scanned from about 50MB to 28MB, and removed disk spill",
-			"Refactored 8 more queries onto a centralized pipeline metadata table, cutting run time and partitions scanned by at least 50%, and added a cross session cache so new sessions reuse results instead of querying Snowflake again",
+			"Moved queries onto a centralized pipeline metadata table, cutting run time and partitions scanned by at least 50%, and added a cross session cache so new sessions reuse results instead of querying Snowflake again",
 			"Rebuilt pipeline monitoring on 6 zone specific views and table functions with timestamp pruning. Queries stay well under the 300 second warehouse limit, at 21 seconds for 7 days and 57 seconds for full history",
 			"Build and maintain pipelines delivering financial data to analysts and data scientists, including merging three sources and six files into one and fixing missed after market files",
 		],
