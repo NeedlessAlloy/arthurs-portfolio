@@ -357,10 +357,10 @@ build: ## Build the static export (outputs to out/)
 	@printf "$(GREEN)Building static export...$(NC)\n"
 	npm run build
 
-resume-pdf: build ## Regenerate public/Arthur_Krieger_Resume.pdf from the /resume/print page
-	@printf "$(GREEN)Rendering /resume/print to public/Arthur_Krieger_Resume.pdf...$(NC)\n"
+resume-pdf: build ## Render the /resume/print page to resume-print-preview.pdf (a preview, never the downloadable PDF)
+	@printf "$(GREEN)Rendering /resume/print to resume-print-preview.pdf...$(NC)\n"
 	bash scripts/generate_resume_pdf.sh
-	@printf "$(GREEN)Done. Run 'make build' again so out/ picks up the new PDF.$(NC)\n"
+	@printf "$(GREEN)Done. public/Arthur_Krieger_Resume.pdf is exported from the master resume doc and was not touched.$(NC)\n"
 
 serve-static: ## Serve out/ locally to preview exactly what GitHub Pages will serve
 	@printf "$(GREEN)Serving static build at http://localhost:$(PREVIEW_PORT)$(NC)\n"

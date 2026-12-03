@@ -10,7 +10,7 @@ import { OG_IMAGE } from "@/constants/seo";
 export const metadata: Metadata = {
 	title: "Contact",
 	description:
-		"Get in touch with Arthur Krieger, Software/Platform Engineer and KriegerDataForge founder, about software, data, fitness technology, and more.",
+		"Get in touch with Arthur Krieger, Software and Platform Engineer and KriegerDataForge founder, about software, data, fitness technology, and more.",
 	alternates: { canonical: "https://needlessalloy.github.io/arthurs-portfolio/contact" },
 	openGraph: {
 		title: "Contact Arthur Krieger | KriegerDataForge",

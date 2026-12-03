@@ -176,7 +176,7 @@ export default function RootLayout({
 								name: "Arthur Krieger",
 								givenName: "Arthur",
 								familyName: "Krieger",
-								jobTitle: "Software/Platform Engineer",
+								jobTitle: "Software and Platform Engineer",
 								description:
 									"Software and platform engineer at Charles Schwab, working on internal data platform and cloud infrastructure. Computer Science and Data Science graduate of the University of Michigan.",
 								image: `${BASE_URL}/og.png`,
@@ -219,7 +219,7 @@ export default function RootLayout({
 								alternateName: ["Arthur Krieger Portfolio", "Arthur's Portfolio", "Arthur Krieger's Portfolio"],
 								url: BASE_URL,
 								inLanguage: "en-US",
-								description: "Portfolio of Arthur Krieger, Software/Platform Engineer.",
+								description: "Portfolio of Arthur Krieger, Software and Platform Engineer.",
 								author: { "@id": `${BASE_URL}/#arthur-krieger` },
 								publisher: { "@id": `${BASE_URL}/#arthur-krieger` },
 							},

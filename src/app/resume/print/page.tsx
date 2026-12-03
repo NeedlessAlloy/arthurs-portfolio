@@ -15,10 +15,12 @@ export const metadata: Metadata = {
 };
 
 /**
- * Print-only resume. This page is the single source the PDF in `public/` is
- * generated from, so the site and the downloadable resume can never drift.
+ * Print-only resume, built from the same constants as the site. The downloadable
+ * PDF in `public/` is exported from the master resume doc instead, so this page
+ * is only a preview.
  *
- * Regenerate with `make resume-pdf` (see the Makefile).
+ * Render a preview with `make resume-pdf` (see the Makefile). It writes
+ * resume-print-preview.pdf and never touches the PDF in `public/`.
  */
 export default function ResumePrint() {
 	const resumeProjects = PROJECTS.filter((p) => p.summary);
@@ -93,16 +95,32 @@ export default function ResumePrint() {
 									</p>
 									<p className="whitespace-nowrap text-[9pt] text-neutral-600">{exp.period}</p>
 								</div>
-								<p className="text-[9pt] italic text-neutral-600">{exp.location}</p>
+								<p className="text-[9pt] italic text-neutral-600">{exp.team ? `${exp.team} · ` : ""}{exp.location}</p>
 
-								<ul className="mt-1 space-y-0.5">
-									{(exp.resumeBullets ?? exp.bullets).map((b) => (
-										<li key={b} className="flex gap-1.5 text-[9pt]">
-											<span className="text-neutral-500">•</span>
-											<span>{b}</span>
-										</li>
-									))}
-								</ul>
+								{!exp.resumeBullets && exp.groups ? (
+									exp.groups.map((group) => (
+										<div key={group.label} className="mt-1">
+											<p className="text-[9pt] font-semibold">{group.label}</p>
+											<ul className="space-y-0.5">
+												{group.bullets.map((b) => (
+													<li key={b} className="flex gap-1.5 text-[9pt]">
+														<span className="text-neutral-500">•</span>
+														<span>{b}</span>
+													</li>
+												))}
+											</ul>
+										</div>
+									))
+								) : (
+									<ul className="mt-1 space-y-0.5">
+										{(exp.resumeBullets ?? exp.bullets).map((b) => (
+											<li key={b} className="flex gap-1.5 text-[9pt]">
+												<span className="text-neutral-500">•</span>
+												<span>{b}</span>
+											</li>
+										))}
+									</ul>
+								)}
 
 								<p className="mt-1 text-[8.5pt] text-neutral-600">
 									<span className="font-semibold">Technologies. </span>

@@ -12,12 +12,12 @@ import { OG_IMAGE } from "@/constants/seo";
 export const metadata: Metadata = {
 	title: "Resume",
 	description:
-		"Arthur Krieger's resume. Software/Platform Engineer at Charles Schwab, Data Engineer intern at Revantage (Blackstone), UMich CS + Data Science 2025. Skills include Python, TypeScript, React, Next.js, Snowflake, SQL, GCP, Terraform, and more.",
+		"Arthur Krieger's resume. Software and Platform Engineer at Charles Schwab, Data Engineer intern at Revantage (Blackstone), UMich CS + Data Science 2025. Skills include Python, TypeScript, React, Next.js, Snowflake, SQL, GCP, Terraform, and more.",
 	alternates: { canonical: "https://needlessalloy.github.io/arthurs-portfolio/resume" },
 	openGraph: {
 		title: "Resume | Arthur Krieger",
 		description:
-			"Software/Platform Engineer at Charles Schwab. UMich CS + Data Science 2025. Experience in data pipelines, DevOps, dashboards, and full-stack development.",
+			"Software and Platform Engineer at Charles Schwab. UMich CS + Data Science 2025. Experience in data pipelines, DevOps, dashboards, and full-stack development.",
 		url: "https://needlessalloy.github.io/arthurs-portfolio/resume",
 		images: [OG_IMAGE],
 	},
@@ -72,6 +72,9 @@ export default function Resume() {
 											<p className="text-blue-300 text-sm">
 												{exp.company} · {exp.location}
 											</p>
+											{exp.team && (
+												<p className="text-slate-500 text-xs">{exp.team}</p>
+											)}
 										</div>
 
 										<span className="text-slate-500 font-mono text-xs mt-1 sm:mt-0 whitespace-nowrap">
@@ -79,16 +82,38 @@ export default function Resume() {
 										</span>
 									</div>
 
-									<ul className="space-y-1 mb-3">
-										{exp.bullets.map((b, j) => (
-											<li key={j} className="text-slate-400 text-sm flex gap-2">
-												<span className="text-blue-500 mt-0.5 flex-shrink-0">
-													›
-												</span>
-												{b}
-											</li>
-										))}
-									</ul>
+									{exp.groups ? (
+										<div className="space-y-3 mb-3">
+											{exp.groups.map((group) => (
+												<div key={group.label}>
+													<p className="text-blue-200 text-xs font-semibold uppercase tracking-wide mb-1">
+														{group.label}
+													</p>
+													<ul className="space-y-1">
+														{group.bullets.map((b, j) => (
+															<li key={j} className="text-slate-400 text-sm flex gap-2">
+																<span className="text-blue-500 mt-0.5 flex-shrink-0">
+																	›
+																</span>
+																{b}
+															</li>
+														))}
+													</ul>
+												</div>
+											))}
+										</div>
+									) : (
+										<ul className="space-y-1 mb-3">
+											{exp.bullets.map((b, j) => (
+												<li key={j} className="text-slate-400 text-sm flex gap-2">
+													<span className="text-blue-500 mt-0.5 flex-shrink-0">
+														›
+													</span>
+													{b}
+												</li>
+											))}
+										</ul>
+									)}
 
 									<div className="flex flex-wrap gap-1.5">
 										{exp.tech.map((t) => (

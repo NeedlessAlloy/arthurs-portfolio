@@ -51,9 +51,11 @@ The owner's bar here is "tasteful, fast, and correct," not "infinitely extensibl
 - **Statuses mean exactly what they say.** For KriegerDataForge projects, `live-in-development` is only for
   what is deployed and in use while still being built. The rest stay `in-development`, `pre-launch`, or
   `planned`, matching the KDF site
-- **The résumé PDF is generated from `/resume/print`.** After changing the constants it reads, run
-  `make resume-pdf` so the download matches the site. The script calls bare `python`, so on a machine
-  where that resolves to the Windows Store alias, put a working venv first on `PATH`
+- **The résumé PDF is exported from the master resume doc.** `public/Arthur_Krieger_Resume.pdf` is the owner's
+  master resume, exported without its private tailoring notes. Replace it only with a new export of that doc, and
+  never generate it from the site. `make resume-pdf` renders `/resume/print` to `resume-print-preview.pdf` for
+  checking layout, and the script refuses to write over the public PDF. The script calls bare `python`, so on a
+  machine where that resolves to the Windows Store alias, put a working venv first on `PATH`
 - Prose in commas and periods. Avoid em dashes, colons, and semicolons unless they are necessary
 
 ## Tech stack
