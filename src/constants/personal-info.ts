@@ -119,11 +119,13 @@ export const EXPERIENCE: Experience[] = [
 		tech: [
 			"Python",
 			"SQL",
+			"SQLGlot",
 			"Snowflake",
 			"GCP (Cloud Run, Composer, Secret Manager, Cloud Storage)",
 			"Terraform",
 			"GitHub Actions",
 			"Docker",
+			"Kubernetes",
 			"Streamlit",
 			"Control-M",
 			"Java",
