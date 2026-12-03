@@ -58,7 +58,16 @@ export const EXPERIENCE: Experience[] = [
 		bullets: [],
 		groups: [
 			{
-				label: "Data governance and metadata",
+				label: "AI engineering and automation",
+				bullets: [
+					"Lead AI engineering for the platform team. Built an agentic workflow on GitHub Copilot CLI with an orchestrator and parallel support agents, a fixed lifecycle that runs from intake and research through design, planning, implementation, verification and hand off, team standards encoded as rules, tool limited specialist agents and a weekly golden task eval suite.",
+					"Used it to deliver October's sprint work, with test harnesses and UAT checks for each change, adding up to about 160 commits and more than 11 tracked initiatives in one month. I then packaged it as a versioned agentic kit for the team and shipped seven releases in a week.",
+					"Helped develop the team's MCP server, which gives Copilot retrieval augmented search over our codebase and Snowflake metadata. Weekly Airflow jobs pull object definitions and access grants from Snowflake, code and metadata are chunked and embedded with Vertex AI into Cloud SQL with pgvector, and access is checked against Snowflake role grants before any search runs.",
+					"Designed the target state for team AI tooling, including a platform CLI support agent, a multi model review panel that hides model identity to avoid self preference, and an approval gate that limits publishing to a team's own scope. My manager pitched it to our director, who approved it, and I will lead and implement its development.",
+				],
+			},
+			{
+				label: "Data governance and integrity",
 				bullets: [
 					"Architected and implemented a declarative metadata reconciliation system that stops schema deployments from silently stripping warehouse governance metadata. I took it from the first conversation in mid April to working end to end in production at the end of August 2026. It replaced fragile per deploy snapshot and restore logic, cut recovery of thousands of metadata rows from three to four hours of manual rework to seconds, and has absorbed more than 200 schema deployments since go live with no human involvement.",
 					"Built the end to end metadata pipeline with Git YAML as the single source of truth. The governance team defines metadata in Excel, and my scripts convert it to YAML that is merged to the main branch on GitHub through pull requests with metadata quality checks in CI, then published to Google Cloud Storage buckets. Snowflake reads the files through an external stage, where a scanner stored procedure compares file hashes to find changed and removed files and records them in a state table that a worker procedure processes. Excel keeps metadata management fast for the governance team, and YAML keeps it easy to parse, review and deploy. Snowflake is reconciled to the YAML with typed mapping contracts, tracked lifecycle states, dry runs and a full replay mode that rebuilds metadata after drift or an incident.",
@@ -74,29 +83,7 @@ export const EXPERIENCE: Experience[] = [
 				],
 			},
 			{
-				label: "Observability dashboards and query performance",
-				bullets: [
-					"Took ownership of the team's Streamlit dashboard when I came back full time. The team had used the dashboard I built as an intern as its baseline, and I rebuilt it to be much smoother, more efficient and easier to navigate, around a feature based architecture with shared components and developer documentation, and turned it into a template other tenant teams start from. The template saves teams weeks, if not a month, of development time, because the boilerplate comes already set up with SSO and our shared Streamlit utilities Python package.",
-					"Cut execution time of the dashboard's main Snowflake queries roughly in half and removed disk spill for a dashboard with more than 100 daily users. Across 8 SLA and data quality queries, run time fell from about 2 seconds to under 1, data scanned fell from 50 MB to 28 MB, and partitions read were roughly halved.",
-					"Refactored 8 more queries onto a centralized pipeline metadata table, cutting run time and partitions scanned by at least 50%, and added a cross session cache so new sessions reuse results instead of querying Snowflake again.",
-					"Rebuilt pipeline monitoring on 6 zone specific views and table functions with timestamp pruning, so every source shows under its own domain. Queries stay well under the 300 second warehouse limit, at 21 seconds for 7 days and 57 seconds for full history.",
-					"Made the dashboard configurable per domain and subdomain, so it loads only each team's pages across three data zones and three page types. The zones are source, connected store and consumption mart, and the page types are SLA, data quality and pipeline.",
-					"Built governed exception workflows so teams can suppress known data quality rules and securities with a reason and a validity window, and pass rates are recalculated to match. Tens of thousands of known securities were loaded at launch.",
-					"Rebuilt single sign on so login takes one click instead of three and logout fully clears the session, and fixed data quality summary and detail counts to zero mismatches in UAT.",
-					"Rebuilt the data governance dashboard from scratch with monitoring, audit, run trace, metadata search, coverage and data contract pages, plus a YAML and Excel authoring assistant. I'm now working with the governance team and its stakeholders on the enhancements they want.",
-				],
-			},
-			{
-				label: "Shared packages and developer platform",
-				bullets: [
-					"Created shared Python packages for single sign on with PKCE, GCP access and Snowflake access, with masked secrets, secret caching and SQL injection checks, published through CI with unit tests.",
-					"Built a shared Streamlit utilities package and migrated duplicated auth, grid, session and URL code out of four dashboards. It enforces sign on policy centrally and passes 1,781 tests with a 10.00 pylint score.",
-					"Published a Streamlit dashboard template with sign on, Snowflake access, Docker, security scanning and Cloud Run deployment ready out of the box, plus scripts that provision a new dashboard repository in minutes.",
-					"Onboarded three tenant teams onto the dashboard platform with their own Cloud Run infrastructure and the template, and gave a fourth team its own Cloud Run job and storage bucket.",
-				],
-			},
-			{
-				label: "Infrastructure, CI/CD and security",
+				label: "Platform access and infrastructure for tenant teams",
 				bullets: [
 					"Provision GCP infrastructure with Terraform across sandbox, dev, QA, UAT and PROD environments, including Cloud Run apps, jobs and buckets, and build CI/CD that ships Docker images to Cloud Run.",
 					"Helped develop the shared GitHub Actions workflow repository that all of our CI/CD pipelines reference. Tens of teams depend on it every day for their non production and production deployments, and it runs without issues.",
@@ -108,15 +95,23 @@ export const EXPERIENCE: Experience[] = [
 					"Upgraded a Java API to Spring Boot 4 and a current Snowflake JDBC driver, got it running locally for the first time on the team, and cleared its Black Duck and CodeQL findings to green. I also cleared the dashboard's Veracode findings.",
 					"Coordinate weekly PROD releases, more than 14 so far, with change request templates and an archived release channel.",
 					"Build and maintain pipelines delivering financial data to analysts and data scientists, including merging three sources and six files into one and fixing missed after market files.",
+					"Created shared Python packages for single sign on with PKCE, GCP access and Snowflake access, with masked secrets, secret caching and SQL injection checks, published through CI with unit tests.",
+					"Built a shared Streamlit utilities package and migrated duplicated auth, grid, session and URL code out of four dashboards. It enforces sign on policy centrally and passes 1,781 tests with a 10.00 pylint score.",
+					"Published a Streamlit dashboard template with sign on, Snowflake access, Docker, security scanning and Cloud Run deployment ready out of the box, plus scripts that provision a new dashboard repository in minutes.",
+					"Onboarded three tenant teams onto the dashboard platform with their own Cloud Run infrastructure and the template, and gave a fourth team its own Cloud Run job and storage bucket.",
 				],
 			},
 			{
-				label: "AI engineering",
+				label: "Cost, performance and observability",
 				bullets: [
-					"Lead AI engineering for the platform team. Built an agentic workflow on GitHub Copilot CLI with an orchestrator and parallel support agents, a fixed lifecycle that runs from intake and research through design, planning, implementation, verification and hand off, team standards encoded as rules, tool limited specialist agents and a weekly golden task eval suite.",
-					"Used it to deliver October's sprint work, with test harnesses and UAT checks for each change, adding up to about 160 commits and more than 11 tracked initiatives in one month. I then packaged it as a versioned agentic kit for the team and shipped seven releases in a week.",
-					"Helped develop the team's MCP server, which gives Copilot retrieval augmented search over our codebase and Snowflake metadata. Weekly Airflow jobs pull object definitions and access grants from Snowflake, code and metadata are chunked and embedded with Vertex AI into Cloud SQL with pgvector, and access is checked against Snowflake role grants before any search runs.",
-					"Designed the target state for team AI tooling, including a platform CLI support agent, a multi model review panel that hides model identity to avoid self preference, and an approval gate that limits publishing to a team's own scope. My manager pitched it to our director, who approved it, and I will lead and implement its development.",
+					"Took ownership of the team's Streamlit dashboard when I came back full time. The team had used the dashboard I built as an intern as its baseline, and I rebuilt it to be much smoother, more efficient and easier to navigate, around a feature based architecture with shared components and developer documentation, and turned it into a template other tenant teams start from. The template saves teams weeks, if not a month, of development time, because the boilerplate comes already set up with SSO and our shared Streamlit utilities Python package.",
+					"Cut execution time of the dashboard's main Snowflake queries roughly in half and removed disk spill for a dashboard with more than 100 daily users. Across 8 SLA and data quality queries, run time fell from about 2 seconds to under 1, data scanned fell from 50 MB to 28 MB, and partitions read were roughly halved.",
+					"Refactored 8 more queries onto a centralized pipeline metadata table, cutting run time and partitions scanned by at least 50%, and added a cross session cache so new sessions reuse results instead of querying Snowflake again.",
+					"Rebuilt pipeline monitoring on 6 zone specific views and table functions with timestamp pruning, so every source shows under its own domain. Queries stay well under the 300 second warehouse limit, at 21 seconds for 7 days and 57 seconds for full history.",
+					"Made the dashboard configurable per domain and subdomain, so it loads only each team's pages across three data zones and three page types. The zones are source, connected store and consumption mart, and the page types are SLA, data quality and pipeline.",
+					"Built governed exception workflows so teams can suppress known data quality rules and securities with a reason and a validity window, and pass rates are recalculated to match. Tens of thousands of known securities were loaded at launch.",
+					"Rebuilt single sign on so login takes one click instead of three and logout fully clears the session, and fixed data quality summary and detail counts to zero mismatches in UAT.",
+					"Rebuilt the data governance dashboard from scratch with monitoring, audit, run trace, metadata search, coverage and data contract pages, plus a YAML and Excel authoring assistant. I'm now working with the governance team and its stakeholders on the enhancements they want.",
 				],
 			},
 		],

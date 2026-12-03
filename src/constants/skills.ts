@@ -2,6 +2,18 @@ import type { SkillGroup } from "@/types/portfolio";
 
 export const SKILL_GROUPS: SkillGroup[] = [
 	{
+		label: "AI Engineering",
+		color: "cosmic",
+		skills: [
+			"Claude Code",
+			"Codex CLI",
+			"GitHub Copilot CLI",
+			"Multi agent workflows",
+			"Agent guardrails",
+			"Evals"
+		],
+	},
+	{
 		label: "Languages",
 		color: "nebula",
 		skills: [
@@ -97,18 +109,6 @@ export const SKILL_GROUPS: SkillGroup[] = [
 			"Veracode",
 			"Black Duck",
 			"CodeQL"
-		],
-	},
-	{
-		label: "AI Engineering",
-		color: "cosmic",
-		skills: [
-			"Claude Code",
-			"Codex CLI",
-			"GitHub Copilot CLI",
-			"Multi agent workflows",
-			"Agent guardrails",
-			"Evals"
 		],
 	},
 	{
