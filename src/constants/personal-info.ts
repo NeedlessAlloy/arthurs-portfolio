@@ -12,9 +12,9 @@ export const PERSONAL_INFO = {
 		instagram: "https://www.instagram.com/needless2say_dbfan/",
 		kriegerdataforge: "https://kriegerdataforge.com",
 	},
-	bio: "I graduated from the University of Michigan College of Engineering in 2025 with a Bachelor of Science in Computer Science and a minor in Data Science. I work as a Software and Platform Engineer at Charles Schwab on the Wealth Asset Management Engineering Team, where I lead the AI engineering front for our Snowflake data platform team and build data governance systems, dashboards, shared Python packages, CI/CD and cloud infrastructure.",
+	bio: "I graduated from the University of Michigan College of Engineering in 2025 with a Bachelor of Science in Computer Science and a minor in Data Science. I work as a Software and Platform Engineer at Charles Schwab on the Wealth Asset Management Engineering Team, where I lead the AI engineering front for our Snowflake data platform team and build data platform infrastructure, CI/CD automation and internal tooling, including cloud infrastructure, shared Python packages and dashboards.",
 	summary:
-		"Software and platform engineer at Charles Schwab on the Wealth Asset Management Engineering Team, where I lead the AI engineering front for our Snowflake data platform team. I designed and built the metadata reconciliation system that keeps warehouse governance metadata safe through schema deployments, and I own the Streamlit dashboards, shared Python packages and dashboard template that governance and tenant data teams build on. I build systems that are safe to run again, easy to observe and simple for non engineers to use.",
+		"Software and platform engineer at Charles Schwab on the Wealth Asset Management Engineering Team, focused on data platform infrastructure, CI/CD automation, AI engineering and internal tooling for our Snowflake data platform team, where I lead the AI engineering front. I provision GCP infrastructure with Terraform, build GitHub Actions CI/CD, and own the Streamlit dashboards, shared Python packages and dashboard template that tenant data teams build on. I also designed and built the metadata reconciliation system that keeps warehouse metadata safe through schema deployments. I build systems that are safe to run again, easy to observe and simple for non engineers to use.",
 };
 
 export const EDUCATION: Education[] = [
