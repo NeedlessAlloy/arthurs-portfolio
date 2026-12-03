@@ -31,7 +31,7 @@ const PHASES: Phase[] = [
 	{
 		id: "03",
 		title: "Active Deployment",
-		subtitle: "Software/Platform Engineer · Charles Schwab · Chicago",
+		subtitle: "Software and Platform Engineer · Charles Schwab · Chicago",
 		period: "2025 — Present",
 		status: "online",
 	},

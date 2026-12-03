@@ -12,13 +12,22 @@ export interface SkillGroup {
 	skills: string[];
 }
 
+export interface ExperienceGroup {
+	label: string;
+	bullets: string[];
+}
+
 export interface Experience {
 	role: string;
 	company: string;
 	location: string;
 	period: string;
+	/** Optional line under the company, such as the team name. */
+	team?: string;
 	bullets: string[];
-	/** Condensed bullets for the printed resume. Falls back to `bullets` when absent. */
+	/** Bullets grouped under headings. When present, pages show these in place of `bullets`. */
+	groups?: ExperienceGroup[];
+	/** Condensed bullets for the printed resume. Falls back to `groups`, then `bullets`, when absent. */
 	resumeBullets?: string[];
 	tech: string[];
 }

@@ -93,16 +93,32 @@ export default function ResumePrint() {
 									</p>
 									<p className="whitespace-nowrap text-[9pt] text-neutral-600">{exp.period}</p>
 								</div>
-								<p className="text-[9pt] italic text-neutral-600">{exp.location}</p>
+								<p className="text-[9pt] italic text-neutral-600">{exp.team ? `${exp.team} · ` : ""}{exp.location}</p>
 
-								<ul className="mt-1 space-y-0.5">
-									{(exp.resumeBullets ?? exp.bullets).map((b) => (
-										<li key={b} className="flex gap-1.5 text-[9pt]">
-											<span className="text-neutral-500">•</span>
-											<span>{b}</span>
-										</li>
-									))}
-								</ul>
+								{!exp.resumeBullets && exp.groups ? (
+									exp.groups.map((group) => (
+										<div key={group.label} className="mt-1">
+											<p className="text-[9pt] font-semibold">{group.label}</p>
+											<ul className="space-y-0.5">
+												{group.bullets.map((b) => (
+													<li key={b} className="flex gap-1.5 text-[9pt]">
+														<span className="text-neutral-500">•</span>
+														<span>{b}</span>
+													</li>
+												))}
+											</ul>
+										</div>
+									))
+								) : (
+									<ul className="mt-1 space-y-0.5">
+										{(exp.resumeBullets ?? exp.bullets).map((b) => (
+											<li key={b} className="flex gap-1.5 text-[9pt]">
+												<span className="text-neutral-500">•</span>
+												<span>{b}</span>
+											</li>
+										))}
+									</ul>
+								)}
 
 								<p className="mt-1 text-[8.5pt] text-neutral-600">
 									<span className="font-semibold">Technologies. </span>

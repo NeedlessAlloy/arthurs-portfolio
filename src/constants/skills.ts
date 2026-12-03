@@ -6,12 +6,55 @@ export const SKILL_GROUPS: SkillGroup[] = [
 		color: "nebula",
 		skills: [
 			"Python",
+			"SQL",
 			"TypeScript",
 			"JavaScript",
+			"Java",
 			"C/C++",
-			"SQL",
 			"R",
 			"HTML/CSS"
+		],
+	},
+	{
+		label: "Data & Cloud",
+		color: "stellar",
+		skills: [
+			"Snowflake (stored procedures, tasks, external stages, Iceberg)",
+			"Databricks",
+			"Azure",
+			"GCP (Cloud Run, Composer, Cloud Storage, Secret Manager)",
+			"AWS",
+			"PostgreSQL",
+			"DuckDB",
+			"Streamlit",
+			"Pandas",
+			"PyTorch",
+			"TensorFlow",
+		],
+	},
+	{
+		label: "Data Governance",
+		color: "green",
+		skills: [
+			"Metadata catalogs",
+			"Data contracts",
+			"Data quality rules",
+			"Least privilege RBAC",
+			"Audit logging",
+			"Run traceability from CI to warehouse logs"
+		],
+	},
+	{
+		label: "Backend",
+		color: "green",
+		skills: [
+			"FastAPI",
+			"REST APIs",
+			"Spring Boot",
+			"SQLModel",
+			"SQLAlchemy",
+			"Pydantic",
+			"Alembic"
 		],
 	},
 	{
@@ -26,15 +69,18 @@ export const SKILL_GROUPS: SkillGroup[] = [
 		],
 	},
 	{
-		label: "Backend",
+		label: "DevOps & Infrastructure",
 		color: "green",
 		skills: [
-			"FastAPI",
-			"REST APIs",
-			"SQLModel",
-			"SQLAlchemy",
-			"Pydantic",
-			"Alembic"
+			"Terraform",
+			"GitHub Actions",
+			"Docker",
+			"CI/CD",
+			"Control-M",
+			"Airflow",
+			"Bitbucket",
+			"Bamboo",
+			"Vercel"
 		],
 	},
 	{
@@ -47,48 +93,35 @@ export const SKILL_GROUPS: SkillGroup[] = [
 			"PKCE",
 			"argon2id",
 			"OWASP",
-			"Bandit"
+			"Bandit",
+			"Veracode",
+			"Black Duck",
+			"CodeQL"
 		],
 	},
 	{
-		label: "Data & Cloud",
-		color: "stellar",
+		label: "AI Engineering",
+		color: "cosmic",
 		skills: [
-			"Snowflake",
-			"Databricks",
-			"PostgreSQL",
-			"GCP",
-			"Azure",
-			"AWS",
-			"Vercel",
-			"Streamlit",
-			"Pandas",
-			"PyTorch",
-			"TensorFlow",
-		],
-	},
-	{
-		label: "DevOps & Infrastructure",
-		color: "green",
-		skills: [
-			"Terraform",
-			"GitHub Actions",
-			"Docker",
-			"CI/CD",
-			"Bitbucket",
-			"Bamboo"
+			"Claude Code",
+			"Codex CLI",
+			"GitHub Copilot CLI",
+			"Multi agent workflows",
+			"Agent guardrails",
+			"Evals"
 		],
 	},
 	{
 		label: "Testing & Quality",
-		color: "cosmic",
+		color: "stellar",
 		skills: [
 			"pytest",
+			"Mutation testing",
 			"Playwright",
 			"Ruff",
 			"mypy",
-			"ESLint",
-			"CodeQL"
+			"pylint",
+			"ESLint"
 		],
 	},
 	{

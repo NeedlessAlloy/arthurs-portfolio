@@ -127,6 +127,11 @@ export default async function About() {
 												<p className="text-blue-300 text-sm font-medium">
 													{exp.company}
 												</p>
+												{exp.team && (
+													<p className="text-slate-400 text-xs">
+														{exp.team}
+													</p>
+												)}
 												<p className="text-slate-500 text-xs">
 													{exp.location}
 												</p>
@@ -137,16 +142,38 @@ export default async function About() {
 											</span>
 										</div>
 
-										<ul className="space-y-1.5 mb-4">
-											{exp.bullets.map((bullet, j) => (
-												<li key={j} className="text-slate-400 text-sm flex gap-2">
-													<span className="text-blue-500 mt-0.5 flex-shrink-0">
-														›
-													</span>
-													{bullet}
-												</li>
-											))}
-										</ul>
+										{exp.groups ? (
+											<div className="space-y-3 mb-4">
+												{exp.groups.map((group) => (
+													<div key={group.label}>
+														<p className="text-blue-200 text-xs font-semibold uppercase tracking-wide mb-1.5">
+															{group.label}
+														</p>
+														<ul className="space-y-1.5">
+															{group.bullets.map((bullet, j) => (
+																<li key={j} className="text-slate-400 text-sm flex gap-2">
+																	<span className="text-blue-500 mt-0.5 flex-shrink-0">
+																		›
+																	</span>
+																	{bullet}
+																</li>
+															))}
+														</ul>
+													</div>
+												))}
+											</div>
+										) : (
+											<ul className="space-y-1.5 mb-4">
+												{exp.bullets.map((bullet, j) => (
+													<li key={j} className="text-slate-400 text-sm flex gap-2">
+														<span className="text-blue-500 mt-0.5 flex-shrink-0">
+															›
+														</span>
+														{bullet}
+													</li>
+												))}
+											</ul>
+										)}
 
 										<div className="flex flex-wrap gap-1.5">
 											{exp.tech.map((t) => (
