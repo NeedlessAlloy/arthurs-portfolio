@@ -1,12 +1,14 @@
 #!/usr/bin/env bash
 #
-# Render /resume/print from the static export to public/Arthur_Krieger_Resume.pdf.
+# Render /resume/print from the static export to resume-print-preview.pdf, a
+# preview for checking the print page's layout.
 #
-# The PDF and the site are generated from the same constants in src/constants/,
-# so the downloadable resume can never drift from the one on the site.
+# The downloadable resume, public/Arthur_Krieger_Resume.pdf, is exported from the
+# master resume doc, not from this page. This script refuses to write over it, so
+# running it can never replace the master resume.
 #
 # Usage:
-#   make resume-pdf          # build first, then regenerate the PDF
+#   make resume-pdf          # build first, then render the preview
 #   ./scripts/generate_resume_pdf.sh [output.pdf]
 #
 # Requires: a completed `npm run build` (out/ must exist) and Microsoft Edge or
@@ -24,7 +26,15 @@ set -euo pipefail
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PORT="${PORT:-4187}"
-DEST="${1:-$REPO/public/Arthur_Krieger_Resume.pdf}"
+DEST="${1:-$REPO/resume-print-preview.pdf}"
+
+# The downloadable PDF comes from the master resume doc. Never overwrite it.
+PROTECTED="$REPO/public/Arthur_Krieger_Resume.pdf"
+DEST_ABS="$(cd "$(dirname "$DEST")" 2>/dev/null && pwd)/$(basename "$DEST")"
+if [ "$DEST_ABS" = "$PROTECTED" ]; then
+	echo "Refusing to overwrite public/Arthur_Krieger_Resume.pdf. It is exported from the master resume doc."
+	exit 1
+fi
 
 BROWSER=""
 for candidate in \

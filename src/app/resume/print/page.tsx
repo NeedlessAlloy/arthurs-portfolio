@@ -15,10 +15,12 @@ export const metadata: Metadata = {
 };
 
 /**
- * Print-only resume. This page is the single source the PDF in `public/` is
- * generated from, so the site and the downloadable resume can never drift.
+ * Print-only resume, built from the same constants as the site. The downloadable
+ * PDF in `public/` is exported from the master resume doc instead, so this page
+ * is only a preview.
  *
- * Regenerate with `make resume-pdf` (see the Makefile).
+ * Render a preview with `make resume-pdf` (see the Makefile). It writes
+ * resume-print-preview.pdf and never touches the PDF in `public/`.
  */
 export default function ResumePrint() {
 	const resumeProjects = PROJECTS.filter((p) => p.summary);

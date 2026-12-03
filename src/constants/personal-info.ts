@@ -76,7 +76,7 @@ export const EXPERIENCE: Experience[] = [
 			{
 				label: "Observability dashboards and query performance",
 				bullets: [
-					"Took ownership of the team's Streamlit dashboard when I joined full time, after the team had built on the dashboard I made as an intern. I rebuilt it around a feature based architecture with shared components and developer documentation, and turned it into a template other tenant teams start from. The template saves teams weeks, if not a month, of development time, because the boilerplate comes already set up with SSO and our shared Streamlit utilities Python package.",
+					"Took ownership of the team's Streamlit dashboard when I came back full time. The team had used the dashboard I built as an intern as its baseline, and I rebuilt it to be much smoother, more efficient and easier to navigate, around a feature based architecture with shared components and developer documentation, and turned it into a template other tenant teams start from. The template saves teams weeks, if not a month, of development time, because the boilerplate comes already set up with SSO and our shared Streamlit utilities Python package.",
 					"Cut execution time of the dashboard's main Snowflake queries roughly in half and removed disk spill for a dashboard with more than 100 daily users. Across 8 SLA and data quality queries, run time fell from about 2 seconds to under 1, data scanned fell from 50 MB to 28 MB, and partitions read were roughly halved.",
 					"Refactored 8 more queries onto a centralized pipeline metadata table, cutting run time and partitions scanned by at least 50%, and added a cross session cache so new sessions reuse results instead of querying Snowflake again.",
 					"Rebuilt pipeline monitoring on 6 zone specific views and table functions with timestamp pruning, so every source shows under its own domain. Queries stay well under the 300 second warehouse limit, at 21 seconds for 7 days and 57 seconds for full history.",
@@ -150,7 +150,7 @@ export const EXPERIENCE: Experience[] = [
 		location: "Lone Tree, CO",
 		period: "June 2024 - August 2024",
 		bullets: [
-			"Proved Streamlit was a strong framework for the team's data dashboards. The team adopted my dashboard as its base and built on it.",
+			"Spearheaded proving Streamlit for the team's data dashboard use case. The team then used my dashboard as its baseline and built on it.",
 			"Built Streamlit and Snowflake dashboards for data observability, pipeline operations and data profiling metrics as part of an Agile scrum team.",
 			"Presented a research plan on using generative AI to synthesize data and improve fraud protection.",
 		],
